@@ -10,9 +10,7 @@
 	},
 	"pnpm": {
 		"overrides": {
-			"rollup": "^4.59.0",
-			"monaco-editor@0.56.0>dompurify": "^3.5.2",
-			"pptxgenjs@4.0.1>image-size": "^2.0.3"
+			"rollup": "^4.59.0"
 		}
 	},
 	"dependencies": {
