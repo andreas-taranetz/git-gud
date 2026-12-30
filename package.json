@@ -2,6 +2,7 @@
 	"name": "git-gud",
 	"type": "module",
 	"private": true,
+	"packageManager": "pnpm@10.26.0",
 	"scripts": {
 		"build": "slidev build",
 		"dev": "slidev --open",
@@ -16,6 +17,7 @@
 		"@slidev/cli": "^52.14.2",
 		"@slidev/theme-apple-basic": "^0.25.1",
 		"@slidev/theme-default": "latest",
+		"markdown-it": "^14.5.0",
 		"qrcode.vue": "^3.8.1",
 		"vue": "^3.5.32"
 	}
